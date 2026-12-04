@@ -28,7 +28,7 @@ services:
     ports:
       - "5001:5001"
     environment:
-      - MONGODB_URI=mongodb+srv://studycore-user:StudyCore2025!@studycore-cluster.hrf7olj.mongodb.net/studycore?retryWrites=true&w=majority&appName=studycore-cluster
+      - MONGODB_URI=${MONGODB_URI}
       - PORT=5001
     networks:
       - studycore-network
@@ -41,7 +41,7 @@ services:
     ports:
       - "5002:5002"
     environment:
-      - MONGODB_URI=mongodb+srv://studycore-user:StudyCore2025!@studycore-cluster.hrf7olj.mongodb.net/studycore?retryWrites=true&w=majority&appName=studycore-cluster
+      - MONGODB_URI=${MONGODB_URI}
       - PORT=5002
     networks:
       - studycore-network
@@ -54,7 +54,7 @@ services:
     ports:
       - "5003:5003"
     environment:
-      - MONGODB_URI=mongodb+srv://studycore-user:StudyCore2025!@studycore-cluster.hrf7olj.mongodb.net/studycore?retryWrites=true&w=majority&appName=studycore-cluster
+      - MONGODB_URI=${MONGODB_URI}
       - PORT=5003
     networks:
       - studycore-network
@@ -67,7 +67,7 @@ services:
     ports:
       - "5004:5004"
     environment:
-      - MONGODB_URI=mongodb+srv://studycore-user:StudyCore2025!@studycore-cluster.hrf7olj.mongodb.net/studycore?retryWrites=true&w=majority&appName=studycore-cluster
+      - MONGODB_URI=${MONGODB_URI}
       - PORT=5004
     networks:
       - studycore-network
